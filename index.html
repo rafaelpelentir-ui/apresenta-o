@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dossiê de Contratação Especial - curiculos.rlp</title>
+    <style>
+        :root {
+            --bg-calm: #f0f4f8;       /* Azul acinzentado bem claro e relaxante */
+            --card-white: #ffffff;    /* Fundo dos cartões limpo */
+            --primary-soft: #4a7c59;  /* Verde sálvia suave para sucesso e destaque */
+            --blue-soft: #6883ba;     /* Azul sereno para os títulos */
+            --text-dark: #2f3e46;     /* Cinza escuro suave para leitura confortável */
+            --text-muted: #6c757d;    /* Subtítulos */
+            --border-light: #e5e9f0;  /* Divisórias delicadas */
+            --gold-soft: #dfb24c;    /* Destaques financeiros importantes */
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-calm);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: var(--card-white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(164, 180, 203, 0.2);
+            width: 100%;
+            max-width: 850px;
+            border: 1px solid var(--border-light);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--border-light);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--blue-soft);
+            font-size: 26px;
+            margin: 0 0 8px 0;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin: 0;
+        }
+
+        /* Ficha Técnica Organizada do Davi */
+        .ficha-candidato {
+            background-color: #f8fafc;
+            border-left: 4px solid var(--blue-soft);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 35px;
+        }
+
+        .ficha-titulo {
+            font-size: 16px;
+            font-weight: bold;
+            color: var(--blue-soft);
+            margin-top: 0;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .grid-perfil {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            font-size: 14.5px;
+        }
+
+        .grid-item strong {
+            color: var(--text-dark);
+        }
+
+        .grid-completo {
+            grid-column: span 2;
+        }
+
+        /* Seção da Entrevista Gravada */
+        .secao-titulo {
+            font-size: 18px;
+            color: var(--text-dark);
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .bloco-pergunta {
+            margin-bottom: 25px;
+            background-color: #fafbfc;
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            padding: 18px;
+        }
+
+        .pergunta {
+            font-weight: bold;
+            color: var(--blue-soft);
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .resposta {
+            margin: 0;
+            font-size: 14.5px;
+            line-height: 1.6;
+            color: var(--text-dark);
+            padding-left: 12px;
+            border-left: 2px solid var(--primary-soft);
+        }
+
+        /* Tabela Organizadora da Proposta e Benefícios */
+        .box-proposta {
+            background-color: #f4f7f6;
+            border: 1px solid #e1e8e6;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 35px;
+        }
+
+        .proposta-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .badge-sucesso {
+            background-color: #e8f5e9;
+            color: var(--primary-soft);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .grid-valores {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            font-size: 14px;
+        }
+
+        .valor-item {
+            background: var(--card-white);
+            padding: 12px 15px;
+            border-radius: 6px;
+            border: 1px solid var(--border-light);
+        }
+
+        .valor-item strong {
+            color: var(--primary-soft);
+        }
+
+        .destaque-especial {
+            grid-column: span 2;
+            background-color: #fff9e6;
+            border: 1px solid #ffeaa7;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Cabeçalho -->
+    <div class="header">
+        <h1>Relatório Consolidado de Processo Seletivo</h1>
+        <p class="subtitle">Apresentação Técnica da Entrevista — curiculos.rlp</p>
+    </div>
+
+    <!-- Ficha Técnica do Davi M. -->
+    <div class="ficha-candidato">
+        <div class="ficha-titulo">Ficha do Profissional Entrevistado</div>
+        <div class="grid-perfil">
+            <div class="grid-item"><strong>Nome do Candidato:</strong> Davi M.</div>
+            <div class="grid-item"><strong>Idade:</strong> 18 Anos</div>
+            <div class="grid-item"><strong>Histórico eSports:</strong> Jogador de Free Fire competitivo desde 2017</div>
+            <div class="grid-item"><strong>Posição no Ranking:</strong> Chegou entre os 6 melhores do Brasil no FF</div>
+            <div class="grid-item"><strong>Patrimônio Gamer:</strong> Conta avaliada em R$ 6.000,00 (Full Itens)</div>
+            <div class="grid-item"><strong>Lazer & Hobbies:</strong> Gosta de jogar competitivamente e andar de bike</div>
+            <div class="grid-item grid-completo"><strong>Objetivo Profissional:</strong> Crescer na vida, acumular engajamento e estruturar seu próprio negócio no futuro.</div>
+            <div class="grid-item grid-completo"><strong>Cargos Indicados:</strong> Auxiliar de Administração / Chefe de Escritório / Técnico Bancário</div>
+        </div>
+    </div>
+
+    <!-- Diálogo Gravado da Entrevista -->
+    <div class="secao-titulo">Transcrições das Respostas Oficiais</div>
+
+    <div class="bloco-pergunta">
+        <div class="pergunta">Pergunta 1: Como sua jornada desde 2017 até alcançar o Top 6 do Brasil no Free Fire apoia seus planos de ter seu próprio negócio no futuro?</div>
+        <p class="resposta">O cenário profissional me ensinou resiliência precoce. Construir uma conta avaliada em R$ 6k e disputar contra os melhores exige constância e visão de mercado. Eu trago essa mentalidade empreendedora focada em metas e atração de público para consolidar minha carreira interna e gerar forte engajamento para a empresa.</p>
+    </div>
+
+    <div class="bloco-pergunta">
+        <div class="pergunta">Pergunta 2: De que maneira os seus hobbies, como andar de bike e jogar estrategicamente, influenciam sua produtividade administrativa?</div>
+        <p class="resposta">Andar de bike equilibra minha rotina, trazendo energia física e foco mental. No escritório ou banco, esse controle se reflete em clareza técnica absoluta para gerenciar equipes, coordenar finanças e executar tarefas administrativas ágeis, mantendo a calma nas tomadas de decisão sob pressão.</p>
+    </div>
+
+    <div class="bloco-pergunta">
+        <div class="pergunta">Pergunta 3: Diante das responsabilidades de Chefe de Escritório ou Técnico Bancário, como avalia o volume operacional atrelado à flexibilidade da jornada proposta?</div>
+        <p class="resposta">A escala especial e o controle de metas compensam perfeitamente o alto fluxo de trabalho exigido. Trabalhar de forma focada e produtiva me permite entregar resultados melhores em menos tempo, usando a folga compensatória do banco de horas para recarregar as energias e manter o alto nível de entrega corporativa.</p>
+    </div>
+
+    <!-- Estrutura da Proposta Financeira de Elite -->
+    <div class="box-proposta">
+        <div class="proposta-header">
+            <h3 style="margin: 0; font-size: 16px; color: var(--text-dark); text-transform: uppercase; letter-spacing: 0.5px;">📋 Condições e Oferta de Contratação</h3>
+            <span class="badge-sucesso">Probabilidade de Aceite: 99%</span>
+        </div>
+
+        <div class="grid-valores">
+            <div class="valor-item">Salário de Experiência (Primeiros 3 meses): <strong>R$ 8.978,93</strong></div>
+            <div class="valor-item">Salário Efetivado (Líquido/Limpo): <strong>R$ 13.876,87</strong></div>
+            <div class="valor-item">Margem de Evolução Salarial: <strong>Possibilidade de aumento superior a 40%</strong></div>
+            <div class="valor-item">Vale Alimentação Mensal: <strong>R$ 1.873,09</strong></div>
+            <div class="valor-item">Bônus de Assiduidade (Extra por zero faltas): <strong>R$ 2.378,98</strong></div>
+            <div class="valor-item">Banco de Horas Extra (A cada bloco de 6h feitas): <strong>R$ 864,98</strong></div>
+            <div class="valor-item">Premiações de Performance: <strong>R$ 2.000,00 a R$ 3.783,01 todo final de semana</strong></div>
+            <div class="valor-item">Jornada Prática Especial: <strong>Escala 3x4 (4h por dia). Se trabalhar 2h em um dia, ganha folga extra no outro.</strong></div>
+            <div class="valor-item">Descanso Extraordinário: <strong>+4 meses de férias bônus integradas no período de 3 anos intensos</strong></div>
